@@ -46,7 +46,7 @@ Self-hosted cybersecurity workflow automation powered by Letta agents.
 
 ## Quick Start
 
-> **Delta is demo software for the "AI for SOC Analysts" course.** Each release is a fresh install. If you installed an earlier version, remove it completely (`docker compose down -v --rmi local && docker compose up -d --build`) and install the new one. No data is carried over. Back up anything you want to keep first.
+> Delta Community is the open-source edition, built for evaluation and small team use. Each release is a fresh install. If you installed an earlier version, remove it completely (`docker compose down -v --rmi local && docker compose up -d --build`) and install the new one. No data is carried over. Back up anything you want to keep first.
 
 ### Prerequisites
 
